@@ -1,0 +1,3 @@
+-Mon premier objectif est de comprendre Linux 
+-mon deuxieme objectif est de comprendre comment mon git et github communiquent
+-le troisieme est d´etre alaise a utiliser ces outils 
