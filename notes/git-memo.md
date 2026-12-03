@@ -1,0 +1,10 @@
+mkdir = creer un fichier
+pwd= regarder dans quel directory on est 
+ls= lister les fichier du directory
+cd= changer de dirrectory
+cd..= un pas en arriere
+git commit -m = faire un commit
+git push = envoyer le commit a github
+git status= connaitre le statut git
+git add fichier = ajouter un fichier
+nano .gitignore = pour lister q l´interieur tous les fichier secret a ne pas afficher 
