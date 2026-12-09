@@ -1,4 +1,4 @@
-|nom | definition | exemple |analogie
+|nom | definition | exemple |analogie|
  --- | --- | --- | --- | ---|
 |adresse IP | une adresse IP est un numero attribue a un appareil conncte a un reseau|192.168.1.10 | imagine que chaque maison possede une adresse postale pour recevoir du courrier. maisonA:12 rue de paris;maisonB:25 rue de Berlin.Sur Internet, les appareils ont egalement une adresse postale pour envoyer et recevoir des informations.| 
 |Masque de sous reseau | il permet de determiner quelle pqrtie d'une adresse IP represente le reseau et quelle partie identifie l'appareil.En d'autre termes c'st lui qui permet de savoir si deux appareils appartiennent au meme reseau|adresse IP:192.168.1.10; Masque:255.255.255.0; Dans cet exemple:192.168.1 represente la partie reseau et 10 represente la partie appareil. un autre appareil pourrait avoir: 192.168.1.20 |Imaginons un immeuble:le nom de la rue represente le reseau; le numero de l'appartement represente l'appareil. Le masque permet de distinguer les deux informations.
