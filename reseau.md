@@ -7,3 +7,13 @@
 |La passerelle(Gateway) | C'est un equipement qui permet a un appareil de communiquer avec d'autres reseaux.Dans un reseau domestique, ta box internet joue generalement le role de passerelle.| Ton ordinateur:192.168.1.10 ; ta passerelle: 192.168.1.1 Ton ordi veut communiquer avec un serveur sur internet. Il peut pas directement atteindre ce reseau exterieur.Il envoie donc les donnees a sa passerelle, qui les transmet vers leur destination| Imaginons que j'habite dans une maison ferme. Je veux sortir pour aller au supermarche.Je dois obligatoirement passer par le portail principal.Mon appareil = mon ordinateur.Ma residence = mon reseau local. Mon portail = ma passerelle. Le monde = internet. Sans passerelle configuree, mon ordi peut communiquer avec certains appareils de mon reseau local, mais pas normalement avec les reseaux exterieurs.|
 |Les ports reseau: 22, 80, 443| Une adresse IP identifie une machine, tandis qu'un port permet de designer un service qui fonctionne sur cette machine.| 22 = ssh:un protocole qui permet de se connecter a distance a une autre machine de maniere securise; Port80 = http protocole qui permet a ton navigateur et a un serveur Web de communiquer.| Port443 = https est la version securise e de HTTP.Il utilise le chiffrement TLS pour proteger les echanges entre le navigateur et le serveur.| ssh: ssh utilisateur@192.168.1.20; http: http://monsite.com; https: https://monsite.com | ssh: J'utilise une connexion securise pour entrer dans ton bureau et controler mon ordi a distance; HTTP:-mon navigateur demande une page. -le serveur recois la demande. - le serveur renvoie la page. -mon navigateur l'affiche.(http ne chiffre pas normalement les communications. Les infos echanges peuvent etre interceptees). -https:les infos echanges sont chiffrees pour empecher les personnes exterieurs de les lire facilement. C'est particulierement important lorsque : -tu te connctes a ton compte bancaire. -Entres ton mot de passe. -effectues un paiement. -transmets des informations personnelles.|
  
+Questions:
+1-C'est quoi une adresse IP?
+2-comment identifier un CIDR?
+3- Quels sont les commandes qu'on peut utiliser pour rechercher son adresse IP, son IP route, le nom de son serveur DNS?
+4-inserre la commande d'un nom de domaine et traduis le en adresse IP.
+5-Donne les differences qui existent entre les differents ports 22, 80 et 443.
+6-Fais un schema bien structure pour expliquer ce qui se passe lorsque:
+a-lorsque 2 appareils veulent communiquer dans la meme maison.
+b-lorsque 2 appareils de 2 endroits differents veulent communiquer.
+
