@@ -1,0 +1,5 @@
+{
+ "app": {"nom":"mon-app", "version": 1.0},
+ "serveur": {"hote":"localhost", "port": 8080, "actif": true},
+ "tags": ["test", "demo"]
+}
