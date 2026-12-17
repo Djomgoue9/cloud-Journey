@@ -1,0 +1,15 @@
+2026-11-19 10:15:02 INFO Démarrage du service
+2026-11-19 10:15:05 INFO Connexion réussie
+2026-11-19 10:15:10 WARNING Mémoire presque pleine
+2026-11-19 10:15:15 ERROR Connexion échouée
+2026-11-19 10:15:20 INFO Utilisateur connecté
+2026-11-19 10:15:25 WARNING Temps de réponse élevé
+2026-11-19 10:15:30 INFO Chargement terminé
+2026-11-19 10:15:35 ERROR Fichier introuvable
+2026-11-19 10:15:40 INFO Service actif
+2026-11-19 10:15:45 WARNING Espace disque faible
+2026-11-19 10:15:50 ERROR Erreur serveur
+2026-11-19 10:15:55 INFO Sauvegarde réussie
+2026-11-19 10:16:00 INFO Arrêt demandé
+2026-11-19 10:16:05 WARNING Tentative de reconnexion
+ligne cassée
